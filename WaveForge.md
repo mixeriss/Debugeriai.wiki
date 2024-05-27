@@ -44,6 +44,11 @@ Parsisiuntus is GitHub projekto versija, atsidaryti jį per "Godot" variklį. Pa
 ![image](https://github.com/mixeriss/Debugeriai/assets/81439637/b642d6f0-7b3e-490a-bfb6-c7cb636516d9)
 
 Pasileidus žaidimą turėtu būti matomas toksai ekranas
-![image](https://github.com/mixeriss/Debugeriai/assets/81439637/83e26049-f13c-41c7-98c6-7f9eede0ac14)
- 
-Paspaudus mygtuka "Start", paskui "Host" jūs 
+![image](https://github.com/mixeriss/Debugeriai/assets/81439637/6e1d6ad4-851c-4f72-a77a-32fea5d43ee1) 
+
+Paspaudus mygtuka "Start", paskui jūs pradėsite žaisti.
+![image](https://github.com/mixeriss/Debugeriai/assets/81439637/7ea2cbd6-1667-48c6-990c-451145739135)
+
+kontroles galima pasikeisti pradiniame meniu>options>controls
+
+Žaidimo tikslas - kuo ilgiau išgyventi vis stiprėjančias ir gausėjančias gaujas priešų.
