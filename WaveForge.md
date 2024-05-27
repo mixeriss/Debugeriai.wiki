@@ -2,7 +2,7 @@
 
 ***
 ### Kūrėjai
-Projekto autoriai Kauno Technologijos Universiteto, Informatikos, IF-2/2 grupės studentai: Vytautas Barvainis, Mantas Gustaitis, Justinas Belskis, Matas Jokubas Tamašauskas
+Projekto autoriai Kauno Technologijos Universiteto, Informatikos, IF-2/2 grupės studentai: Vytautas Barvainis, Mantas Gustaitis, Justinas Belskis, Matas Jokubas Tamašauskas.
 ***
 ### Projekto aprašymas
 WaveForge yra dinamiškas ir įtraukiantis viršutinės kameros šaudyklės žaidimas, skirtas Windows operacinės sistemos kompiuteriams. Žaidimas buvo įkvėptas populiaraus „Fortnite“ žaidimo ir siūlo unikalų derinį, kuriame žaidėjai gali statyti struktūras, rinkti išteklius ir kovoti su priešų bangomis.
