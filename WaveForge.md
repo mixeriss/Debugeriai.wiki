@@ -10,7 +10,17 @@ WaveForge yra dinamiškas ir įtraukiantis viršutinės kameros šaudyklės žai
 ### Techninis aprašymas
 Projektas kurtas naudojant "Godot" žaidimo kūrimo variklį kuris naudoja savo GDScript programavimo kalbą. Projekto darbų pasiskirstymui ir valdymui buvo naudota "Jira", komunikacijai naudota "Discord" programa.
 
-Pagrindinis projekto techninis reikalavimas - sukurti funkcionuojantį vieno žaidėjo žaidimą, kuriame galimą statyti gynybines struktūras, gintis nuo priešų. Esminės įgyvendintos techninės užduotys
+Pagrindinis projekto techninis reikalavimas - sukurti funkcionuojantį vieno žaidėjo žaidimą, kuriame galimą statyti gynybines struktūras, gintis nuo priešų. Esminės įgyvendintos techninės užduotys:
+
+* Game menu
+* Basic movement
+* Tile-based environment
+* Aim and shooting system
+* Basic resources
+* Add enemy bots
+* Add dodge mechanic
+* Implement mining system
+
 
 ***
 ### Architektūra
