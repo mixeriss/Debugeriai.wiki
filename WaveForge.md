@@ -35,23 +35,23 @@ Kadangi 'Game' mazge taip pat yra ir 'World' ir 'Player' mazgai, jų pradinės f
 ### Testavimas
 1.
 ![image](https://github.com/mixeriss/Debugeriai/assets/81439637/6d17b303-c7b2-4e9b-87ad-8a87326adf3a)
-Išsrpęsta
+Išspręsta
 
 2. 
 ![image](https://github.com/mixeriss/Debugeriai/assets/81439637/430d3221-a978-4f28-a5ac-f9f2e508369c)
-Išsrpęsta
+Išspręsta
 
 3.
 ![image](https://github.com/mixeriss/Debugeriai/assets/81439637/3d8829a9-6dcd-4d7a-aeeb-c2d4b2bc1a70)
-Išsrpęsta
+Išspręsta
 
 4.
 ![image](https://github.com/mixeriss/Debugeriai/assets/81439637/118908f7-b26b-4c05-a57d-12cbb24c57c4)
-Išsrpęsta
+Išspręsta
 
 5.
 ![image](https://github.com/mixeriss/Debugeriai/assets/81439637/4fa697a4-c666-46ca-8bf4-c3c7941dfa08)
-Išsrpęsta
+Išspręsta
 
 ***
 ### Vartotojo dokumentacija
